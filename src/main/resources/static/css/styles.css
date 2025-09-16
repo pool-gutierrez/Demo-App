@@ -1,0 +1,115 @@
+/* Fondo y sombra general */
+body {
+	background-color: #f0f8ff;
+	font-family: 'Arial', sans-serif;
+}
+
+.container {
+	background-color: #fff;
+	padding: 30px;
+	border-radius: 8px;
+	box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+	color: #4CAF50;
+	font-size: 2.5rem;
+}
+
+h5 {
+	color: #333;
+}
+
+.btn {
+	font-size: 1rem;
+	padding: 12px 20px;
+	border-radius: 6px;
+	box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.btn-info {
+	background-color: #17a2b8;
+	color: white;
+}
+
+.btn-info:hover {
+	background-color: #138496;
+}
+
+.btn-success {
+	background-color: #28a745;
+	color: white;
+}
+
+.btn-success:hover {
+	background-color: #218838;
+}
+
+.btn-warning {
+	background-color: #ffc107;
+	color: white;
+}
+
+.btn-warning:hover {
+	background-color: #e0a800;
+}
+
+/* Sección de contador y texto */
+.counter-section {
+	background-color: #eaf2f8;
+	padding: 20px;
+	border-radius: 8px;
+	margin-bottom: 30px;
+}
+
+.instructions {
+	background-color: #f7f7f7;
+	padding: 15px;
+	border-radius: 8px;
+	border-left: 5px solid #4CAF50;
+	margin-bottom: 30px;
+}
+
+.progress {
+	height: 20px;
+	border-radius: 10px;
+}
+
+.progress-bar {
+	line-height: 20px;
+	text-align: center;
+}
+
+/* Estilo para la lista del modal */
+.modal-body {
+	background-color: #f9f9f9;
+	padding: 15px;
+}
+
+.list-group-item {
+	background-color: #fdfdfd;
+	border: 1px solid #ddd;
+	margin-bottom: 10px;
+	border-radius: 6px;
+	padding: 15px;
+}
+
+.list-group-item strong {
+	color: #007bff;
+}
+
+.list-group-item .progress {
+	margin-top: 10px;
+}
+
+.modal-footer {
+	background-color: #f7f7f7;
+	border-top: 1px solid #ddd;
+}
+
+/* Separador entre intentos */
+.attempt-divider {
+	border-top: 2px solid #ccc;
+	margin-top: 20px;
+	margin-bottom: 20px;
+}
